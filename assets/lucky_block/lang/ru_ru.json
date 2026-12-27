@@ -1,0 +1,16 @@
+{
+  "block.lucky_block.lucky_block": "Счастливый блок",
+  "item.lucky_block.lucky_block": "Счастливый блок",
+  "item.lucky_block.lucky_block.luck": "удача",
+  "item.lucky_block.lucky_block.customDrop": "Имеет пользовательские капли",
+  "item.lucky_block.lucky_sword": "Счастливый меч",
+  "item.lucky_block.lucky_bow": "Счастливый лук",
+  "item.lucky_block.lucky_potion": "Счастливое зелье",
+  "block.lucky_block.lucky_block.veryLucky": "Очень удачный блок",
+  "block.lucky_block.lucky_block.unlucky": "Неудачный блок",
+  "item.lucky_block.lucky_potion.veryLucky": "Очень счастливое зелье",
+  "item.lucky_block.lucky_potion.unlucky": "Несчастливое зелье",
+  "itemGroup.lucky_block.lucky": "Lucky Block",
+  "entity.lucky_block.lucky_villager": "Hero Villager",
+  "entity.lucky_block.lucky_zombie": "Lucky Zombie"
+}

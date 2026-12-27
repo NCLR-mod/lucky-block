@@ -1,0 +1,16 @@
+{
+  "block.lucky_block.lucky_block": "लकी ब्लॉक",
+  "item.lucky_block.lucky_block": "लकी ब्लॉक",
+  "item.lucky_block.lucky_block.luck": "लक",
+  "item.lucky_block.lucky_block.customDrop": "इसमें कस्टम ड्रॉप्स हैं",
+  "item.lucky_block.lucky_sword": "लकी स्वॉर्ड",
+  "item.lucky_block.lucky_bow": "लकी बो",
+  "item.lucky_block.lucky_potion": "लकी पोशन",
+  "block.lucky_block.lucky_block.veryLucky": "वेरी लकी ब्लॉक",
+  "block.lucky_block.lucky_block.unlucky": "अनलकी ब्लॉक",
+  "item.lucky_block.lucky_potion.veryLucky": "वेरी लकी पोशन",
+  "item.lucky_block.lucky_potion.unlucky": "अनलकी पोशन",
+  "itemGroup.lucky_block.lucky": "Lucky Block",
+  "entity.lucky_block.lucky_villager": "Hero Villager",
+  "entity.lucky_block.lucky_zombie": "Lucky Zombie"
+}

@@ -1,0 +1,16 @@
+{
+  "block.lucky_block.lucky_block": "Bloque de la suerte",
+  "item.lucky_block.lucky_block": "Bloque de la suerte",
+  "item.lucky_block.lucky_block.luck": "suerte",
+  "item.lucky_block.lucky_block.customDrop": "Tiene caídas personalizadas",
+  "item.lucky_block.lucky_sword": "Espada de la suerte",
+  "item.lucky_block.lucky_bow": "Arco de la suerte",
+  "item.lucky_block.lucky_potion": "Poción de la suerte",
+  "block.lucky_block.lucky_block.veryLucky": "Bloque muy afortunado",
+  "block.lucky_block.lucky_block.unlucky": "Bloque desafortunado",
+  "item.lucky_block.lucky_potion.veryLucky": "Poción muy afortunada",
+  "item.lucky_block.lucky_potion.unlucky": "Poción de mala suerte",
+  "itemGroup.lucky_block.lucky": "Lucky Block",
+  "entity.lucky_block.lucky_villager": "Hero Villager",
+  "entity.lucky_block.lucky_zombie": "Lucky Zombie"
+}

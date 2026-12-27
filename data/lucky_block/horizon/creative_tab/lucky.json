@@ -1,0 +1,10 @@
+{
+  "title": "itemGroup.lucky_block.lucky",
+  "icon": "lucky_block:lucky_block",
+  "items": [
+    "lucky_block:lucky_block",
+    "lucky_block:lucky_sword",
+    "lucky_block:lucky_bow",
+    "lucky_block:lucky_potion"
+  ]
+}

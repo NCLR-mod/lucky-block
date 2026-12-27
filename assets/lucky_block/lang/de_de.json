@@ -1,0 +1,16 @@
+{
+  "block.lucky_block.lucky_block": "Lucky Block",
+  "item.lucky_block.lucky_block": "Lucky Block",
+  "item.lucky_block.lucky_block.luck": "Glück",
+  "item.lucky_block.lucky_block.customDrop": "Eigene Drops",
+  "item.lucky_block.lucky_sword": "Lucky Schwert",
+  "item.lucky_block.lucky_bow": "Lucky Bogen",
+  "item.lucky_block.lucky_potion": "Lucky Trank",
+  "block.lucky_block.lucky_block.veryLucky": "Sehr guter Lucky Block",
+  "block.lucky_block.lucky_block.unlucky": "Schlechter Lucky Block",
+  "item.lucky_block.lucky_potion.veryLucky": "Sehr guter Lucky Trank",
+  "item.lucky_block.lucky_potion.unlucky": "Schlechter Lucky Trank",
+  "itemGroup.lucky_block.lucky": "Lucky Block",
+  "entity.lucky_block.lucky_villager": "Hero Villager",
+  "entity.lucky_block.lucky_zombie": "Lucky Zombie"
+}

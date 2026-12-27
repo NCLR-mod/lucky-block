@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "lucky_block:lucky_block",
+    "minecraft:nether_star"
+  ],
+  "result": {
+    "id": "lucky_block:lucky_block",
+    "count": 1
+  }
+}

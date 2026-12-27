@@ -1,0 +1,12 @@
+id = "lucky_block"
+name = "幸运方块"
+version = "1.2.8"
+description = "按照官方 Lucky Block NeoForge 1.21.6-13.0 版本移植：官方贴图模型、8金锭+投掷器合成、官方掉落表（工具护甲/方块/物品/生物/结构/英雄装备）、幸运剑/幸运弓/幸运药水、英雄村民、自然生成"
+authors = ["NCLR community"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
+sha512 = "4f9f2232d780a21a93786c8713d256c8439c124c57d2079cfa9d4d36242844f6899ff12cca72f398713ba166bb195e0310ad9a1f380ddbf2942f05d879ca5c26"

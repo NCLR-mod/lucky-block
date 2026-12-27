@@ -1,0 +1,16 @@
+{
+  "block.lucky_block.lucky_block": "幸运方块",
+  "item.lucky_block.lucky_block": "幸运方块",
+  "item.lucky_block.lucky_block.luck": "幸运",
+  "item.lucky_block.lucky_block.customDrop": "自定义掉落物",
+  "item.lucky_block.lucky_sword": "幸运剑",
+  "item.lucky_block.lucky_bow": "幸运弓",
+  "item.lucky_block.lucky_potion": "幸运药水",
+  "block.lucky_block.lucky_block.veryLucky": "非常幸运的方块",
+  "block.lucky_block.lucky_block.unlucky": "非常倒霉的方块",
+  "item.lucky_block.lucky_potion.veryLucky": "非常幸运的药水",
+  "item.lucky_block.lucky_potion.unlucky": "非常倒霉的药水",
+  "itemGroup.lucky_block.lucky": "幸运方块",
+  "entity.lucky_block.lucky_villager": "幸运村民",
+  "entity.lucky_block.lucky_zombie": "幸运僵尸"
+}

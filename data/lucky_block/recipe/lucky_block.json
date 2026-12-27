@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#D#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:gold_ingot",
+    "D": "minecraft:dropper"
+  },
+  "result": { "id": "lucky_block:lucky_block", "count": 1 }
+}

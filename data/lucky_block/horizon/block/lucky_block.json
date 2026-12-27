@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:gold_block",
+  "properties": {
+    "hardness": 1.5,
+    "explosion_resistance": 6.0,
+    "sounds": "minecraft:gold_block"
+  },
+  "item": true
+}

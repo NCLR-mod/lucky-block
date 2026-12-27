@@ -1,0 +1,16 @@
+{
+  "block.lucky_block.lucky_block": "ラッキーブロック",
+  "item.lucky_block.lucky_block": "ラッキーブロック",
+  "item.lucky_block.lucky_block.luck": "ラック",
+  "item.lucky_block.lucky_block.customDrop": "カスタムドロップがあります",
+  "item.lucky_block.lucky_sword": "ラッキーソード",
+  "item.lucky_block.lucky_bow": "ラッキーボウ",
+  "item.lucky_block.lucky_potion": "ラッキーポーション",
+  "block.lucky_block.lucky_block.veryLucky": "非常にラッキーブロック",
+  "block.lucky_block.lucky_block.unlucky": "不運なブロック",
+  "item.lucky_block.lucky_potion.veryLucky": "非常に幸運なポーション",
+  "item.lucky_block.lucky_potion.unlucky": "不運なポーション",
+  "itemGroup.lucky_block.lucky": "Lucky Block",
+  "entity.lucky_block.lucky_villager": "Hero Villager",
+  "entity.lucky_block.lucky_zombie": "Lucky Zombie"
+}

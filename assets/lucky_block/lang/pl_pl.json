@@ -1,0 +1,16 @@
+{
+  "block.lucky_block.lucky_block": "Szczęśliwy blok",
+  "item.lucky_block.lucky_block": "Szczęśliwy blok",
+  "item.lucky_block.lucky_block.luck": "szczęście",
+  "item.lucky_block.lucky_block.customDrop": "Ma niestandardowe zrzuty",
+  "item.lucky_block.lucky_sword": "Szczęśliwy Miecz",
+  "item.lucky_block.lucky_bow": "Szczęśliwy łuk",
+  "item.lucky_block.lucky_potion": "Szczęśliwa Mikstura",
+  "block.lucky_block.lucky_block.veryLucky": "Blok bardzo Szczęśliwy",
+  "block.lucky_block.lucky_block.unlucky": "Nieszczęsny blok",
+  "item.lucky_block.lucky_potion.veryLucky": "Bardzo Szczęśliwa Mikstura",
+  "item.lucky_block.lucky_potion.unlucky": "Nieszczęsna mikstura",
+  "itemGroup.lucky_block.lucky": "Lucky Block",
+  "entity.lucky_block.lucky_villager": "Hero Villager",
+  "entity.lucky_block.lucky_zombie": "Lucky Zombie"
+}

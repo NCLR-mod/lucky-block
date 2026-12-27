@@ -1,0 +1,7 @@
+/target
+/mod.wasm
+*.wasm
+*.hmod
+/output/
+/relinked.wasm
+.DS_Store

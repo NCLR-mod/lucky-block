@@ -1,0 +1,16 @@
+{
+  "block.lucky_block.lucky_block": "Heldig blok",
+  "item.lucky_block.lucky_block": "Heldig blok",
+  "item.lucky_block.lucky_block.luck": "Held",
+  "item.lucky_block.lucky_block.customDrop": "Har tilpassede drops",
+  "item.lucky_block.lucky_sword": "Heldigt sværd",
+  "item.lucky_block.lucky_bow": "Heldig bue",
+  "item.lucky_block.lucky_potion": "Heldig trylledrik",
+  "block.lucky_block.lucky_block.veryLucky": "Meget heldig blok",
+  "block.lucky_block.lucky_block.unlucky": "Uheldig blok",
+  "item.lucky_block.lucky_potion.veryLucky": "Meget heldig potion",
+  "item.lucky_block.lucky_potion.unlucky": "Uheldig potion",
+  "itemGroup.lucky_block.lucky": "Lucky Block",
+  "entity.lucky_block.lucky_villager": "Hero Villager",
+  "entity.lucky_block.lucky_zombie": "Lucky Zombie"
+}
